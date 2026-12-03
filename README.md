@@ -9,6 +9,11 @@ Privacy policies and support pages for miramiao apps.
 - [Privacy Policy](https://aichy126.github.io/miramiao/aiterm/privacy.html)
 - [Support](https://aichy126.github.io/miramiao/aiterm/support.html)
 
+## Filely
+
+- [Privacy Policy](https://aichy126.github.io/miramiao/filely/privacy.html)
+- [Support](https://aichy126.github.io/miramiao/filely/support.html)
+
 ---
 
 Contact: info@miramiao.com
